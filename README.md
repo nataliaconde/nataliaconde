@@ -40,7 +40,7 @@ I've been working with different technologies and I love open source communities
 
 <br><br>
 
-> You can observe a lot just by watching. <br>
-> 📖 Yogi Berra
+> Difficulties increase the nearer we get to the goal. <br>
+> 📖 Johann Wolfgang von Goethe
 
-Last update <b>Tuesday, December 1, 2026</b>.
+Last update <b>Friday, January 1, 2027</b>.
